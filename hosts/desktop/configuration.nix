@@ -6,6 +6,7 @@
 
   networking.hostName = "desktop";
 
-  hardware.amdgpu.initrd.enable = true;
+  boot.kernelParams = [ "mem_sleep_default=s2idle" ];
 
+  hardware.amdgpu.initrd.enable = true;
 }
