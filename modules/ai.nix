@@ -4,5 +4,6 @@
     bubblewrap
     claude-code
     codex
+    opencode
   ];
 }
