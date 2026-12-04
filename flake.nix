@@ -8,11 +8,15 @@
     nixos-hardware.inputs.nixpkgs.follows = "nixpkgs";
 
     import-tree.url = "github:denful/import-tree";
+
+    llama-cpp.url = "github:ggml-org/llama.cpp";
+    llama-cpp.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =
     {
       import-tree,
+      llama-cpp,
       nixpkgs,
       nixos-hardware,
       ...
@@ -20,6 +24,7 @@
     {
       nixosConfigurations = {
         desktop = nixpkgs.lib.nixosSystem {
+          specialArgs = { inherit llama-cpp; };
           modules = [
             (import-tree ./modules)
             ./hosts/desktop/configuration.nix
