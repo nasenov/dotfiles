@@ -14,6 +14,9 @@
             "context": 98304,
             "output": 16384
           },
+          "body": {
+            "reasoning_budget_tokens": 512
+          },
           "compatibility": {
             "reasoningField": "reasoning_content"
           }

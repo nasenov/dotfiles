@@ -2,13 +2,12 @@
 {
   services.llama-cpp = {
     enable = true;
-    package = llama-cpp.packages.${pkgs.stdenv.hostPlatform.system}.rocm.override {
-      rocmGpuTargets = "gfx1201";
-    };
+    package = llama-cpp.packages.${pkgs.stdenv.hostPlatform.system}.vulkan;
 
     settings = {
       hf-repo = "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ2_S";
       no-mmproj = true;
+      device = "Vulkan0";
       ctx-size = 98304;
       temp = 1.0;
       top-k = 20;
