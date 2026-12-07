@@ -41,11 +41,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796398231,
-        "narHash": "sha256-gYMfQvEsLxTb7Drsqi6G7VvaHdtYk6y0sCl5JW68Wc8=",
+        "lastModified": 1796596915,
+        "narHash": "sha256-5aA7n22Qak9wtCN4FzJRxnjgt+z47q94BsXES5/HYmQ=",
         "owner": "ggml-org",
         "repo": "llama.cpp",
-        "rev": "a274a3948fa5c917d54a3f28fe8af74bca513688",
+        "rev": "56354d960f6da37d0de1d52f3cc5254b24298423",
         "type": "github"
       },
       "original": {
@@ -61,11 +61,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796139414,
-        "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+        "lastModified": 1796585350,
+        "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
         "owner": "nixos",
         "repo": "nixos-hardware",
-        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
         "type": "github"
       },
       "original": {
