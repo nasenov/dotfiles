@@ -11,7 +11,7 @@
         "qwen4": {
           "modelID": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ2_S",
           "limit": {
-            "context": 98304,
+            "context": 131072,
             "output": 16384
           },
           "body": {

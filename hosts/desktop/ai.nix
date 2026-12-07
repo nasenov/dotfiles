@@ -8,7 +8,7 @@
       hf-repo = "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ2_S";
       no-mmproj = true;
       device = "Vulkan0";
-      ctx-size = 98304;
+      ctx-size = 131072;
       temp = 1.0;
       top-k = 20;
       top-p = 0.95;
