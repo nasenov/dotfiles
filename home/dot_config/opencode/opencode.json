@@ -15,7 +15,8 @@
             "output": 16384
           },
           "body": {
-            "reasoning_effort": "low"
+            "reasoning_effort": "low",
+            "thinking_budget_tokens": 128
           },
           "compatibility": {
             "reasoningField": "reasoning_content"
