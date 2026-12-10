@@ -5,7 +5,7 @@
     "llama": {
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "baseURL": "http://127.0.0.1:9931/v1"
+        "baseURL": "http://127.0.0.1:8000/v1"
       },
       "models": {
         "qwen4-35b-a3b": {
@@ -15,8 +15,7 @@
             "output": 16384
           },
           "body": {
-            "reasoning_effort": "low",
-            "thinking_budget_tokens": 128
+            "reasoning_effort": "low"
           },
           "compatibility": {
             "reasoningField": "reasoning_content"
