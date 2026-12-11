@@ -1,8 +1,8 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "llama/qwen4-35b-a3b",
+  "model": "radiance/qwen4-35b-a3b",
   "providers": {
-    "llama": {
+    "radiance": {
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
         "baseURL": "http://127.0.0.1:8000/v1"
@@ -17,6 +17,14 @@
           "body": {
             "reasoning_effort": "low"
           },
+          "variants": [
+            {
+              "id": "high",
+              "body": {
+                "reasoning_effort": "high"
+              }
+            }
+          ],
           "compatibility": {
             "reasoningField": "reasoning_content"
           }
