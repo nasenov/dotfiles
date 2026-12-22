@@ -9,12 +9,15 @@
     ":automergeBranch",
     ":disableRateLimiting",
     ":dependencyDashboard",
-    ":maintainLockFilesWeekly",
     ":semanticCommits",
     ":timezone(Europe/Sofia)"
   ],
   "dependencyDashboard": {
     "title": "Renovate Dashboard"
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["* * * * 1"]
   },
   "nix": {
     "enabled": true
