@@ -4,7 +4,7 @@
     graalvmPackages.graalvm-ce
     gradle
     jdk25
-    jetbrains.idea
+    intellij-idea
   ];
 
   environment.variables = with pkgs; {
