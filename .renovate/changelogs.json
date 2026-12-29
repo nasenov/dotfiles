@@ -3,9 +3,7 @@
   "packageRules": [
     {
       "description": "Changelog URL for Radiance",
-      "matchPackageNames": [
-        "docker.io/stilldeadcode/radiance"
-      ],
+      "matchPackageNames": ["docker.io/stilldeadcode/radiance"],
       "changelogUrl": "https://radiance.stilldeadco.de/changelog/#v{{{newVersion}}}"
     }
   ]
