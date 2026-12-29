@@ -1,6 +1,4 @@
 ---
-name: radiance
-
 services:
   radiance:
     container_name: radiance
